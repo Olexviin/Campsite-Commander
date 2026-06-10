@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--ST10520342
+    Olerato B Kgonothi
+-->
+
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nature4"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" 🔥"
+            android:textSize="64sp"
+            android:layout_marginTop="36dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome To"
+            android:textSize="24sp"
+            android:textStyle="bold|italic"
+            android:textColor="@android:color/white"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Campsite Commander"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"
+            android:textColor="@android:color/white"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="35dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/nature2"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👥"
+                android:gravity="center"
+                android:textSize="30sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/ItemCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Items in list: 0"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="12dp"
+                android:background="@color/nature4"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btnAddItem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="➕ Add Gear"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/nature3"
+                android:layout_marginBottom="20dp"
+                android:padding="14dp"/>
+
+            <Button
+                android:id="@+id/btnViewList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋 View Gear List"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/nature3"
+                android:layout_marginBottom="20dp"
+                android:padding="14dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@android:color/black"
+                android:layout_marginTop="1dp"
+                android:layout_marginBottom="1dp"/>
+
+            <Button
+                android:id="@+id/btnExit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🚪 Exit App"
+                android:textSize="20sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/nature4"
+                android:padding="14dp"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
